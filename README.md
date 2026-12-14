@@ -34,6 +34,25 @@ ffmpeg -i 梵_敬酒_A套.mp4 -vf "chromakey=0x00FF00:0.12:0.06,despill" -frames
 
 `待机循环_新_01…15`（各 2 秒）+ `待机循环_新_眨眼` / `_闭眼` 是完整的待机循环素材，比 2–3 帧的翻转书细腻得多。
 
+
+## 大文件去哪了（重要）
+
+这台机器到 GitHub 的链路很不稳定，超过 ~70 MB 的 `git push` 会被 408 / 连接重置打断。
+所以策略是：**能推的进仓库，推不动的放 Release**。
+
+- 仓库里直接有：`梵_动作视频/`（54 段，67 MB）、缩略图、索引、编辑器图标、说明。
+- 剩下 5 个大目录在这个仓库的 Release 里（解压后目录名和仓库一致）：
+
+| 附件 | 对应目录 | 大小 |
+| --- | --- | --- |
+| `events.zip` | `事件过场/` | 109.2 MB |
+| `player-skills.zip` | `玩家技能视频/` | 74.1 MB |
+| `fonts.zip` | `字体/` | 123.2 MB |
+| `locres.zip` | `本地化/` | 87.3 MB |
+| `logo-op.zip` | `片头LOGO/` | 211.1 MB |
+
+下载页：https://github.com/DoraemonXqwq/fan-bar-pet-media/releases/tag/media-v1
+
 ## 版权
 
 美术 / 视频 / 字体均来自商业游戏《PUKEY_GODDESS_SHOT_TRICK》，版权归原作方，
